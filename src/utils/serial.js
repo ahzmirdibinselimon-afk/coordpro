@@ -1,0 +1,1 @@
+export function generateSerial(){const y=new Date().getFullYear();const n=Math.floor(Math.random()*9999).toString().padStart(4,'0');return `CP-${y}-${n}`;}
